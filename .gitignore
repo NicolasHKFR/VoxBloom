@@ -1,0 +1,18 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# App dependencies/build
+voxbloom-app/node_modules/
+voxbloom-app/dist/
+voxbloom-app/dist-ssr/
+voxbloom-app/*.local
+
+# Temp
+*.tmp

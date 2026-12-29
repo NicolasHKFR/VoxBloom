@@ -1,0 +1,10 @@
+{
+  "name": "VOXBLOOM — Communication support",
+  "short_name": "VOXBLOOM",
+  "description": "Personalized visual AAC and child-specific vocal pattern matching. Local-first, offline-capable.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7f5",
+  "theme_color": "#2f7d68",
+  "orientation": "any"
+}
